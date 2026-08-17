@@ -30,7 +30,6 @@ gtags.files
 # Codelite
 *.project
 # Visual Studio Code & plugins
-.vscode/*
 !.vscode/extensions.json
 build/.cmake/
 # Zed
@@ -70,7 +69,16 @@ AppDir
 /sounds
 /mods/*
 !/mods/hashimon*
+!/mods/discovery_maps/
+!/mods/discovery_maps/**
+!/mods/neon_dream_bat/
+!/mods/neon_dream_bat/**
+!/mods/glowcap_sprout/
+!/mods/glowcap_sprout/**
 !/mods/mods_here.txt
+# Keep Meshy GLB binaries out of git (large); clone + convert_mesh.py locally
+/mods/neon_dream_bat/*.glb
+/mods/glowcap_sprout/*.glb
 /worlds/*
 !/worlds/worlds_here.txt
 /clientmods/*
@@ -143,3 +151,5 @@ lib/irrlichtmt
 
 # Generated mod storage database
 client/mod_storage.sqlite
+config.bat
+node_modules
